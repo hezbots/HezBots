@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>HEZ BOTS</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #1a1a3d, #0b0b1a);
+    color: white;
+    text-align: center;
+}
+
+h1 {
+    font-size: 3.2rem;
+    margin-top: 40px;
+    letter-spacing: 2px;
+    animation: fadeDown 1s ease;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.hero img {
+    width: 200px;
+    border-radius: 20px;
+    margin: 25px 0;
+    animation: float 3s ease-in-out infinite;
+}
+
+.discord-text {
+    opacity: 0.85;
+    margin-bottom: 20px;
+}
+
+.join-btn {
+    padding: 15px 45px;
+    border-radius: 50px;
+    border: none;
+    background: linear-gradient(135deg, #5865F2, #404EED);
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(88,101,242,0.6);
+    transition: 0.3s;
+}
+
+.join-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 40px rgba(88,101,242,1);
+}
+
+section {
+    margin-top: 90px;
+}
+
+section h2 {
+    font-size: 2.4rem;
+    margin-bottom: 30px;
+}
+
+/* ⭐ GLOWING CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.4s;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    inset: -2px;
+    background: linear-gradient(120deg, #00f2fe, #4facfe, #5865F2);
+    opacity: 0;
+    transition: 0.4s;
+    filter: blur(20px);
+}
+
+.card:hover::before {
+    opacity: 1;
+}
+
+.card:hover {
+    transform: translateY(-12px) scale(1.02);
+}
+
+.card * {
+    position: relative;
+    z-index: 1;
+}
+
+.bot-btn {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: none;
+    background: linear-gradient(135deg, #00f2fe, #4facfe);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.bot-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(79,172,254,0.9);
+}
+
+/* 💳 PREMIUM */
+.premium-box {
+    background: linear-gradient(135deg, #f7b733, #fc4a1a);
+    color: black;
+    padding: 45px;
+    border-radius: 30px;
+    box-shadow: 0 0 40px rgba(252,74,26,0.6);
+}
+
+.premium-box h3 {
+    font-size: 2rem;
+}
+
+.premium-box ul {
+    list-style: none;
+    margin: 25px 0;
+}
+
+.premium-box li {
+    margin: 12px 0;
+    font-weight: bold;
+}
+
+.checkout-btn {
+    padding: 15px 45px;
+    border-radius: 50px;
+    border: none;
+    background: black;
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.checkout-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px black;
+}
+
+footer {
+    margin: 80px 0 20px;
+    opacity: 0.5;
+}
+
+/* Animations */
+@keyframes fadeDown {
+    from {opacity: 0; transform: translateY(-30px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes float {
+    0%,100% {transform: translateY(0);}
+    50% {transform: translateY(-15px);}
+}
+</style>
+</head>
+
+<body>
+
+<h1>HEZ BOTS</h1>
+
+<div class="container">
+
+    <div class="hero">
+        <img src="death.png" alt="HEZ BOTS">
+        <div class="discord-text">Join our Discord Community</div>
+        <button class="join-btn" onclick="location.href='https://discord.gg/fGtuZMVUgg'">
+            Join Discord
+        </button>
+    </div>
+
+    <section>
+        <h2>Bots & Links</h2>
+        <div class="cards">
+
+            <div class="card">
+                <h3>Raid Bot</h3>
+                <p>No admin needed. Raid Any server.</p>
+                <button class="bot-btn" onclick="location.href='https://discord.com/oauth2/authorize?client_id=1452650366020747274'">Get Bot</button>
+            </div>
+
+            <div class="card">
+                <h3>Security X</h3>
+                <p>Best nuke bot.</p>
+                <button class="bot-btn" onclick="location.href='https://discord.com/oauth2/authorize?client_id=1454906265644957696&permissions=8&integration_type=0&scope=bot'">Get Bot</button>
+            </div>
+
+            <div class="card">
+                <h3>???</h3>
+                <p>Soon...</p>
+                <button class="bot-btn" onclick="location.href='soon'">Get Bot</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <h2>Premium</h2>
+        <div class="premium-box">
+            <h3>💎 Premium Benefits</h3>
+            <ul>
+                <li>🚀 Your custom raid</li>
+                <li>🔒 "/dashboard" fully custamizeable nuke dashboard</li>
+                <li>🎨 Ip logger command</li>
+                <li>📞 Flood users dm</li>
+                <li>More soon and its LIFE TIME.</li>
+            </ul>
+            <button class="checkout-btn" onclick="alert('Please make a ticket in discord to purchase.')">
+                💳 Upgrade to Premium
+            </button>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 HEZ BOTS. All rights reserved.
+    </footer>
+
+</div>
+
+</body>
+</html>
